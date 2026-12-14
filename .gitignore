@@ -1,0 +1,4 @@
+*.elc
+/.elpa/
+raven-mode-autoloads.el
+IMPLEMENTATION_PLAN.md
